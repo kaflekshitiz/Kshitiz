@@ -403,6 +403,8 @@ h2 { font-size: clamp(2.55rem, 5vw, 4.35rem); line-height: 1.04; letter-spacing:
     vector-effect: non-scaling-stroke;
 }
 
+.circuit-signal-traces { opacity: 1; }
+
 .circuit-signal-traces path {
     stroke: var(--pulse, #79efdc);
     stroke-width: 2.4;

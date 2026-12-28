@@ -7,13 +7,13 @@
     <meta name="description" content="Kshitiz Kafle, Computer Engineering student at the University of Texas at Arlington.">
     <title>Kshitiz Kafle | Computer Engineering</title>
     <link rel="preload" href="space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="kshitizstyle.css">
-    <script src="portfolio.js" defer></script>
+    <link rel="stylesheet" href="kshitizstyle.css?v=20261228-circuit-fix">
+    <script src="portfolio.js?v=20261228-circuit-fix" defer></script>
 </head>
 <body>
     <!-- A single vector circuit board spans the full viewport behind every section. -->
-    <div class="circuit-background" aria-hidden="true">
-        <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+    <div class="circuit-background" aria-hidden="true" style="position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0">
+        <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false" style="display:block;width:100%;height:100%">
             <defs>
                 <pattern id="board-grid" width="40" height="40" patternUnits="userSpaceOnUse">
                     <circle cx="2" cy="2" r="1" fill="#557681" opacity=".28"/>
@@ -21,7 +21,7 @@
                 </pattern>
             </defs>
             <rect width="1440" height="900" fill="url(#board-grid)"/>
-            <g class="circuit-traces">
+            <g class="circuit-traces" fill="none" stroke="#467681" stroke-width="1">
                 <path d="M-30 78 H168 L216 126 H416 L458 168 H642"/>
                 <path d="M-30 121 H142 L196 175 H361 L420 234 H545"/>
                 <path d="M-30 210 H94 L145 261 H308 L364 317 H538"/>
@@ -55,7 +55,7 @@
                 <path d="M1185 900 V858 L1141 814 V748"/>
                 <path d="M541 493 H565 L618 440 H731 L768 477 H909"/>
             </g>
-            <g class="circuit-pads">
+            <g class="circuit-pads" fill="#0b171f" stroke="#538c98">
                 <circle cx="642" cy="168" r="4"/>
                 <circle cx="545" cy="234" r="4"/>
                 <circle cx="538" cy="317" r="4"/>
@@ -89,7 +89,7 @@
                 <circle cx="1141" cy="748" r="4"/>
                 <circle cx="909" cy="477" r="4"/>
             </g>
-            <g class="circuit-signal-traces">
+            <g class="circuit-signal-traces" fill="none" opacity="0">
                 <path pathLength="100" d="M-30 78 H168 L216 126 H416 L458 168 H642" style="--speed:6.0s;--phase:-1.1s;--pulse:#99bbff"/>
                 <path pathLength="100" d="M-30 121 H142 L196 175 H361 L420 234 H545" style="--speed:7.7s;--phase:-3.4s"/>
                 <path pathLength="100" d="M-30 210 H94 L145 261 H308 L364 317 H538" style="--speed:9.4s;--phase:-5.7s"/>
