@@ -11,6 +11,121 @@
     <script src="portfolio.js" defer></script>
 </head>
 <body>
+    <!-- A single vector circuit board spans the full viewport behind every section. -->
+    <div class="circuit-background" aria-hidden="true">
+        <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+            <defs>
+                <pattern id="board-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <circle cx="2" cy="2" r="1" fill="#557681" opacity=".28"/>
+                    <path d="M40 0H0V40" fill="none" stroke="#233b46" stroke-width=".6" opacity=".3"/>
+                </pattern>
+            </defs>
+            <rect width="1440" height="900" fill="url(#board-grid)"/>
+            <g class="circuit-traces">
+                <path d="M-30 78 H168 L216 126 H416 L458 168 H642"/>
+                <path d="M-30 121 H142 L196 175 H361 L420 234 H545"/>
+                <path d="M-30 210 H94 L145 261 H308 L364 317 H538"/>
+                <path d="M-30 275 H66 L104 313 H244 L292 361 H434"/>
+                <path d="M-30 397 H113 L160 444 H315 L364 493 H541"/>
+                <path d="M-30 452 H80 L127 499 H278 L323 544 H449"/>
+                <path d="M-30 565 H125 L164 604 H340 L397 661 H586"/>
+                <path d="M-30 620 H85 L142 677 H284 L337 730 H486"/>
+                <path d="M-30 796 H176 L232 740 H310"/>
+                <path d="M-30 856 H206 L263 799 H528 L576 751 H650"/>
+                <path d="M1470 58 H1285 L1237 106 H1090 L1054 142 H897"/>
+                <path d="M1470 132 H1330 L1270 192 H1130 L1079 243 H923"/>
+                <path d="M1470 205 H1352 L1311 246 H1176 L1120 302 H975"/>
+                <path d="M1470 338 H1333 L1284 387 H1126 L1073 440 H908"/>
+                <path d="M1470 402 H1369 L1317 454 H1194 L1143 505 H1017"/>
+                <path d="M1470 537 H1362 L1308 591 H1150 L1093 648 H919"/>
+                <path d="M1470 598 H1385 L1327 656 H1204 L1152 708 H1001"/>
+                <path d="M1470 775 H1288 L1225 838 H1008 L963 793 H845"/>
+                <path d="M1470 852 H1318 L1274 896 H1184"/>
+                <path d="M551 -20 V78 L601 128 V232 L644 275 V390"/>
+                <path d="M616 -20 V50 L671 105 V200 L712 241 V321"/>
+                <path d="M744 -20 V94 L795 145 V252 L757 290 V403"/>
+                <path d="M844 -20 V76 L891 123 V240 L847 284 V377"/>
+                <path d="M566 920 V820 L626 760 V653 L678 601 V522"/>
+                <path d="M666 920 V841 L725 782 V669 L694 638"/>
+                <path d="M801 920 V816 L769 784 V665 L816 618 V534"/>
+                <path d="M898 920 V834 L853 789 V706 L911 648 V578"/>
+                <path d="M330 0 V82 L280 132 H237"/>
+                <path d="M1108 0 V86 L1050 144 V210"/>
+                <path d="M357 900 V830 L399 788 V702"/>
+                <path d="M1185 900 V858 L1141 814 V748"/>
+                <path d="M541 493 H565 L618 440 H731 L768 477 H909"/>
+            </g>
+            <g class="circuit-pads">
+                <circle cx="642" cy="168" r="4"/>
+                <circle cx="545" cy="234" r="4"/>
+                <circle cx="538" cy="317" r="4"/>
+                <circle cx="434" cy="361" r="4"/>
+                <circle cx="541" cy="493" r="4"/>
+                <circle cx="449" cy="544" r="4"/>
+                <circle cx="586" cy="661" r="4"/>
+                <circle cx="486" cy="730" r="4"/>
+                <circle cx="310" cy="740" r="4"/>
+                <circle cx="650" cy="751" r="4"/>
+                <circle cx="897" cy="142" r="4"/>
+                <circle cx="923" cy="243" r="4"/>
+                <circle cx="975" cy="302" r="4"/>
+                <circle cx="908" cy="440" r="4"/>
+                <circle cx="1017" cy="505" r="4"/>
+                <circle cx="919" cy="648" r="4"/>
+                <circle cx="1001" cy="708" r="4"/>
+                <circle cx="845" cy="793" r="4"/>
+                <circle cx="1184" cy="896" r="4"/>
+                <circle cx="644" cy="390" r="4"/>
+                <circle cx="712" cy="321" r="4"/>
+                <circle cx="757" cy="403" r="4"/>
+                <circle cx="847" cy="377" r="4"/>
+                <circle cx="678" cy="522" r="4"/>
+                <circle cx="694" cy="638" r="4"/>
+                <circle cx="816" cy="534" r="4"/>
+                <circle cx="911" cy="578" r="4"/>
+                <circle cx="237" cy="132" r="4"/>
+                <circle cx="1050" cy="210" r="4"/>
+                <circle cx="399" cy="702" r="4"/>
+                <circle cx="1141" cy="748" r="4"/>
+                <circle cx="909" cy="477" r="4"/>
+            </g>
+            <g class="circuit-signal-traces">
+                <path pathLength="100" d="M-30 78 H168 L216 126 H416 L458 168 H642" style="--speed:6.0s;--phase:-1.1s;--pulse:#99bbff"/>
+                <path pathLength="100" d="M-30 121 H142 L196 175 H361 L420 234 H545" style="--speed:7.7s;--phase:-3.4s"/>
+                <path pathLength="100" d="M-30 210 H94 L145 261 H308 L364 317 H538" style="--speed:9.4s;--phase:-5.7s"/>
+                <path pathLength="100" d="M-30 275 H66 L104 313 H244 L292 361 H434" style="--speed:11.1s;--phase:-8.0s"/>
+                <path pathLength="100" d="M-30 397 H113 L160 444 H315 L364 493 H541" style="--speed:12.8s;--phase:-10.3s"/>
+                <path pathLength="100" d="M-30 452 H80 L127 499 H278 L323 544 H449" style="--speed:6.5s;--phase:-12.7s;--pulse:#99bbff"/>
+                <path pathLength="100" d="M-30 565 H125 L164 604 H340 L397 661 H586" style="--speed:8.2s;--phase:-3.0s"/>
+                <path pathLength="100" d="M-30 620 H85 L142 677 H284 L337 730 H486" style="--speed:9.9s;--phase:-5.3s"/>
+                <path pathLength="100" d="M-30 796 H176 L232 740 H310" style="--speed:11.6s;--phase:-7.6s"/>
+                <path pathLength="100" d="M-30 856 H206 L263 799 H528 L576 751 H650" style="--speed:13.3s;--phase:-9.9s"/>
+                <path pathLength="100" d="M1470 58 H1285 L1237 106 H1090 L1054 142 H897" style="--speed:7.0s;--phase:-12.2s;--pulse:#99bbff"/>
+                <path pathLength="100" d="M1470 132 H1330 L1270 192 H1130 L1079 243 H923" style="--speed:8.7s;--phase:-2.5s"/>
+                <path pathLength="100" d="M1470 205 H1352 L1311 246 H1176 L1120 302 H975" style="--speed:10.4s;--phase:-4.8s"/>
+                <path pathLength="100" d="M1470 338 H1333 L1284 387 H1126 L1073 440 H908" style="--speed:12.1s;--phase:-7.1s"/>
+                <path pathLength="100" d="M1470 402 H1369 L1317 454 H1194 L1143 505 H1017" style="--speed:13.8s;--phase:-9.4s"/>
+                <path pathLength="100" d="M1470 537 H1362 L1308 591 H1150 L1093 648 H919" style="--speed:7.5s;--phase:-11.7s;--pulse:#99bbff"/>
+                <path pathLength="100" d="M1470 598 H1385 L1327 656 H1204 L1152 708 H1001" style="--speed:9.2s;--phase:-2.1s"/>
+                <path pathLength="100" d="M1470 775 H1288 L1225 838 H1008 L963 793 H845" style="--speed:10.9s;--phase:-4.4s"/>
+                <path pathLength="100" d="M1470 852 H1318 L1274 896 H1184" style="--speed:12.6s;--phase:-6.7s"/>
+                <path pathLength="100" d="M551 -20 V78 L601 128 V232 L644 275 V390" style="--speed:6.3s;--phase:-9.0s"/>
+                <path pathLength="100" d="M616 -20 V50 L671 105 V200 L712 241 V321" style="--speed:8.0s;--phase:-11.3s;--pulse:#99bbff"/>
+                <path pathLength="100" d="M744 -20 V94 L795 145 V252 L757 290 V403" style="--speed:9.7s;--phase:-1.6s"/>
+                <path pathLength="100" d="M844 -20 V76 L891 123 V240 L847 284 V377" style="--speed:11.4s;--phase:-3.9s"/>
+                <path pathLength="100" d="M566 920 V820 L626 760 V653 L678 601 V522" style="--speed:13.1s;--phase:-6.2s"/>
+                <path pathLength="100" d="M666 920 V841 L725 782 V669 L694 638" style="--speed:6.8s;--phase:-8.5s"/>
+                <path pathLength="100" d="M801 920 V816 L769 784 V665 L816 618 V534" style="--speed:8.5s;--phase:-10.8s;--pulse:#99bbff"/>
+                <path pathLength="100" d="M898 920 V834 L853 789 V706 L911 648 V578" style="--speed:10.2s;--phase:-1.2s"/>
+                <path pathLength="100" d="M330 0 V82 L280 132 H237" style="--speed:11.9s;--phase:-3.5s"/>
+                <path pathLength="100" d="M1108 0 V86 L1050 144 V210" style="--speed:13.6s;--phase:-5.8s"/>
+                <path pathLength="100" d="M357 900 V830 L399 788 V702" style="--speed:7.3s;--phase:-8.1s"/>
+                <path pathLength="100" d="M1185 900 V858 L1141 814 V748" style="--speed:9.0s;--phase:-10.4s;--pulse:#99bbff"/>
+                <path pathLength="100" d="M541 493 H565 L618 440 H731 L768 477 H909" style="--speed:10.7s;--phase:-12.7s"/>
+            </g>
+        </svg>
+    </div>
+
     <a class="skip-link" href="#home">Skip to content</a>
     <header class="header">
         <nav class="container nav" aria-label="Main navigation">

@@ -363,3 +363,108 @@ h2 { font-size: clamp(2.55rem, 5vw, 4.35rem); line-height: 1.04; letter-spacing:
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Continuous ambient circuit: vector-only, no script or extra network request. */
+.circuit-background {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 70% 30%, #142f39 0, #0b1018 68%);
+    contain: strict;
+}
+
+.circuit-background svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.circuit-traces,
+.circuit-signal-traces {
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.circuit-traces path {
+    stroke: #467681;
+    stroke-width: 1.15;
+    opacity: .63;
+    vector-effect: non-scaling-stroke;
+}
+
+.circuit-pads circle {
+    fill: #0b171f;
+    stroke: #538c98;
+    stroke-width: 1.2;
+    opacity: .72;
+    vector-effect: non-scaling-stroke;
+}
+
+.circuit-signal-traces path {
+    stroke: var(--pulse, #79efdc);
+    stroke-width: 2.4;
+    stroke-dasharray: 7 93;
+    stroke-dashoffset: 100;
+    opacity: .86;
+    vector-effect: non-scaling-stroke;
+    animation: ambient-signal var(--speed, 10s) linear var(--phase, 0s) infinite;
+}
+
+@keyframes ambient-signal {
+    to { stroke-dashoffset: 0; }
+}
+
+/* The translucent content sections sit above the same living board. */
+main, .footer {
+    position: relative;
+    z-index: 1;
+}
+
+.hero {
+    background:
+        radial-gradient(ellipse at 15% 42%, #0b1018a6 0, transparent 46%),
+        radial-gradient(ellipse at 72% 31%, #15364330 0, transparent 50%);
+}
+
+.about, .contact {
+    background: #10192566;
+}
+
+.explorer {
+    background: #111925e6;
+}
+
+.contact-links a {
+    background: #0b1018dc;
+}
+
+.hero-text .intro, .hero-text .intro-note, .about-text, .section-intro {
+    text-shadow: 0 1px 5px #0b1018;
+}
+
+@media (max-width: 620px) {
+    .circuit-traces path { opacity: .45; }
+    .circuit-signal-traces path { stroke-width: 1.8; opacity: .65; }
+    .hero, .about, .contact { background-color: #0b10183d; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .circuit-signal-traces { display: none; }
+}
+
+/* The central core also receives a gentle idle signal stream. */
+.profile-board:not(.pulse) .signal-paths path {
+    stroke-dasharray: 8 92;
+    stroke-dashoffset: 100;
+    opacity: .64;
+    animation: ambient-signal 6.5s linear infinite;
+}
+.profile-board:not(.pulse) .signal-paths { opacity: .6; }
+.profile-board:not(.pulse) .signal-paths path:nth-child(3n+1) { animation-delay: -4.2s; }
+.profile-board:not(.pulse) .signal-paths path:nth-child(3n+2) { animation-delay: -2.1s; }
+@media (prefers-reduced-motion: reduce) {
+    .profile-board:not(.pulse) .signal-paths { opacity: 0; }
+}
