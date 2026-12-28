@@ -1,487 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8012746196145332"
-     crossorigin="anonymous"></script>
-<!-- 3 -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-8012746196145332"
-     data-ad-slot="2534179168"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8012746196145332"
-     crossorigin="anonymous"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kshitiz Kafle - Portfolio</title>
-    <style>
-        /* Reset and base styles */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f8f9fa;
-        }
-        
-        .container {
-            width: 90%;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        
-        /* Header styles */
-        header {
-            background-color: #ffffff;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-        }
-        
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.5rem 0;
-        }
-        
-        .logo {
-            font-size: 1.9rem;
-            font-weight: 700;
-            color: #0066cc;
-        }
-        
-        .nav-links {
-            display: flex;
-            list-style: none;
-        }
-        
-        .nav-links li {
-            margin-left: 2rem;
-        }
-        
-        .nav-links a {
-            font-size: 1.3rem;
-            text-decoration: none;
-            color: #333;
-            font-weight: 500;
-            transition: color 0.3s;
-        }
-        
-        .nav-links a:hover {
-            color: #0066cc;
-        }
-        
-        /* Hero section */
-        .hero {
-            padding: 8rem 0 5rem;
-            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-        }
-        
-        .hero-content {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 2rem;
-        }
-        
-        .hero-text {
-            flex: 1;
-        }
-        
-        .hero-image {
-            flex: 1;
-            text-align: center;
-        }
-        
-        .hero-image img {
-            max-width: 100%;
-            border-radius: 50%;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            width: 350px;
-            height: 350px;
-            object-fit: cover;
-        }
-        
-        h1 {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            color: #212529;
-        }
-        
-        .hero-text p {
-            font-size: 1.2rem;
-            margin-bottom: 2rem;
-            color: #495057;
-        }
-        
-        .btn {
-            display: inline-block;
-            background-color: #0066cc;
-            color: white;
-            padding: 0.8rem 1.5rem;
-            border-radius: 5px;
-            text-decoration: none;
-            font-weight: 500;
-            transition: background-color 0.3s;
-        }
-        
-        .btn:hover {
-            background-color: #0055aa;
-        }
-        
-        .btn-secondary {
-            background-color: transparent;
-            color: #0066cc;
-            border: 1px solid #0066cc;
-            margin-left: 1rem;
-        }
-        
-        .btn-secondary:hover {
-            background-color: #f1f8ff;
-        }
-        
-        /* About section */
-        .about {
-            padding: 5rem 0;
-            background-color: #ffffff;
-        }
-        
-        .section-title {
-            font-size: 2rem;
-            margin-bottom: 2rem;
-            text-align: center;
-            color: #212529;
-        }
-        
-        .about-content {
-            display: flex;
-            gap: 3rem;
-            align-items: center;
-        }
-        
-        .about-text {
-            flex: 2;
-        }
-        
-        .about-text p{
-            text-align: center;
-            font-size: 1.2rem;
-        }
-        .skills {
-            flex: 1;
-        }
-        
-        .skill-item {
-            margin-bottom: 1rem;
-        }
-        
-        .skill-name {
-            font-weight: 500;
-            margin-bottom: 0.5rem;
-        }
-        
-        .skill-bar {
-            height: 10px;
-            background-color: #e9ecef;
-            border-radius: 5px;
-            overflow: hidden;
-        }
-        
-        .skill-progress {
-            height: 100%;
-            background-color: #0066cc;
-        }
-        
-       
-        
-        /* Contact section */
-        .contact {
-            padding: 5rem 0;
-            background-color: #ffffff;
-        }
-        
-        .contact-content {
-            display: flex;
-            gap: 3rem;
-        }
-        
-        .contact-info {
-            flex: 1;
-        }
-        
-        .contact-form {
-            flex: 1;
-        }
-        
-        .contact-item {
-            display: flex;
-            align-items: center;
-            margin-bottom: 1.5rem;
-        }
-        
-        .contact-icon {
-            width: 50px;
-            height: 50px;
-            background-color: #f1f8ff;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-right: 1rem;
-            color: #0066cc;
-            font-size: 1.2rem;
-        }
-        
-        form input,
-        form textarea {
-            width: 100%;
-            padding: 0.8rem;
-            margin-bottom: 1rem;
-            border: 1px solid #dee2e6;
-            border-radius: 5px;
-            font-family: inherit;
-        }
-        
-        form textarea {
-            min-height: 150px;
-        }
-        
-        /* Footer */
-        footer {
-            background-color: #212529;
-            color: #ffffff;
-            padding: 3rem 0;
-            text-align: center;
-        }
-        
-        .social-links {
-            display: flex;
-            justify-content: center;
-            list-style: none;
-            margin: 2rem 0;
-        }
-        
-        .social-links li {
-            margin: 0 1rem;
-        }
-        
-        .social-links a {
-            color: #ffffff;
-            font-size: 1.5rem;
-            transition: color 0.3s;
-        }
-        
-        .social-links a:hover {
-            color: #0066cc;
-        }
-        
-        .footer-text {
-            font-size: 0.9rem;
-            color: #adb5bd;
-        }
-        
-        /* Responsive design */
-        @media (max-width: 768px) {
-            .hero-content,
-            .about-content,
-            .contact-content {
-                flex-direction: column;
-            }
-            
-            .hero-image {
-                order: -1;
-                margin-bottom: 2rem;
-            }
-            
-            .nav-links {
-                display: none;
-            }
-            
-            h1 {
-                font-size: 2.5rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-    footer {
-        padding: 2rem 0;
-    
-    }
-    
-.social-links {
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        gap: 1rem;
-        width: 100%;
-        margin: 1.5rem 0;
-        padding: 0 1rem;
-    }
-    
-    .social-links li {
-        margin: 0;
-    }
-    
-    .social-links a {
-        font-size: 1.1rem;
-        padding: 0.5rem;
-        display: block;
-    }
-
-
-
-}
-
-@media (max-width: 768px) {
-    nav {
-        justify-content: center;
-    }
-    
-    .logo {
-        text-align: center;
-    }
-    .hero-text h1{
-        font-size: 2.3rem;
-    }
-
-.section-title{
-    font-size: 1.85rem;
-}
-
-
-}
-
-    </style>
-
-
-
-
-
-
+    <meta name="theme-color" content="#0b1018">
+    <meta name="description" content="Kshitiz Kafle, Computer Engineering student at the University of Texas at Arlington.">
+    <title>Kshitiz Kafle | Computer Engineering</title>
+    <link rel="stylesheet" href="kshitizstyle.css">
+    <script src="portfolio.js" defer></script>
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <div class="container">
-            <nav>
-                <div class="logo">Kshitiz Kafle</div>
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
+    <a class="skip-link" href="#home">Skip to content</a>
+    <header class="header">
+        <nav class="container nav" aria-label="Main navigation">
+            <a href="#home" class="wordmark" aria-label="Kshitiz Kafle home">KK<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#interests">Interests</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
     </header>
-
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="container">
-            <div class="hero-content">
+    <main id="home">
+        <section class="hero" id="hero">
+            <div class="container hero-content">
                 <div class="hero-text">
-                    <h1>Hi, I'm Kshitiz Kafle</h1>
-                    <p>I'm a high school graduate passionate about learning and exploring new opportunities. Welcome to my personal website where you can learn more about me and my journey.</p>
-                    <p>I'm constantly looking to develop new skills and expand my knowledge in various fields.</p>
-                    <div class="hero-btns">
-                        <a href="#projects" class="btn">View My Work</a>
-                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    <p class="eyebrow"><span class="indicator"></span> Computer Engineering · UTA</p>
+                    <h1>Kshitiz<br><span>Kafle.</span></h1>
+                    <p class="intro">A curious mind at the intersection of hardware and software.</p>
+                    <p class="muted intro-note">I'm a Computer Engineering student at the University of Texas at Arlington.</p>
+                    <div class="hero-actions">
+                        <a href="#about" class="pill primary">Get to know me</a>
+                        <a href="#contact" class="pill secondary">Contact</a>
                     </div>
                 </div>
-                <div class="hero-image">
-                    <img src="imgkshitiz.PNG" alt="Kshitiz Kafle">
+                <div class="profile-board" id="board">
+                    <div class="board-top">
+                        <span class="mono">PERSONAL / INTERFACE</span>
+                        <span class="mono board-status"><span class="indicator"></span><span id="signal-status" aria-live="polite">STANDBY</span></span>
+                    </div>
+                    <div class="board-inner">
+                        <svg class="board-art" viewBox="0 0 500 460" preserveAspectRatio="none" aria-hidden="true">
+                            <defs>
+                                <pattern id="matrix" width="24" height="24" patternUnits="userSpaceOnUse">
+                                    <circle cx="2" cy="2" r=".7" fill="#7ba2b5" opacity=".24"/>
+                                </pattern>
+                            </defs>
+                            <rect width="500" height="460" fill="url(#matrix)"/>
+                            <g class="traces">
+                                <path d="M0 66 H76 L113 103 H178"/>
+                                <path d="M0 118 H46 L103 175 H178"/>
+                                <path d="M0 230 H178"/>
+                                <path d="M0 342 H46 L103 285 H178"/>
+                                <path d="M0 394 H76 L113 357 H178"/>
+                                <path d="M500 66 H424 L387 103 H322"/>
+                                <path d="M500 118 H454 L397 175 H322"/>
+                                <path d="M500 230 H322"/>
+                                <path d="M500 342 H454 L397 285 H322"/>
+                                <path d="M500 394 H424 L387 357 H322"/>
+                                <path d="M250 0 V52 L220 82"/>
+                                <path d="M250 460 V408 L280 378"/>
+                            </g>
+                            <g class="signal-paths">
+                                <path pathLength="100" d="M0 66 H76 L113 103 H178"/>
+                                <path pathLength="100" d="M0 118 H46 L103 175 H178"/>
+                                <path pathLength="100" d="M0 230 H178"/>
+                                <path pathLength="100" d="M0 342 H46 L103 285 H178"/>
+                                <path pathLength="100" d="M0 394 H76 L113 357 H178"/>
+                                <path pathLength="100" d="M322 103 H387 L424 66 H500"/>
+                                <path pathLength="100" d="M322 175 H397 L454 118 H500"/>
+                                <path pathLength="100" d="M322 230 H500"/>
+                                <path pathLength="100" d="M322 285 H397 L454 342 H500"/>
+                                <path pathLength="100" d="M322 357 H387 L424 394 H500"/>
+                                <path pathLength="100" d="M250 0 V52 L220 82"/>
+                                <path pathLength="100" d="M280 378 L250 408 V460"/>
+                            </g>
+                        </svg>
+                        <span class="coordinate coordinate-top mono">TX / US</span>
+                        <span class="coordinate coordinate-bottom mono">UTA / CE</span>
+                        <div class="portrait">
+                            <img src="portrait.jpg" alt="Portrait of Kshitiz Kafle" fetchpriority="high">
+                            <div class="portrait-border"></div>
+                        </div>
+                    </div>
+                    <div class="board-bottom">
+                        <span class="mono board-hint">INTERACTIVE CIRCUIT</span>
+                        <button id="signal" class="signal-button" type="button"><span class="signal-icon" aria-hidden="true">&#9889;</span> Send a signal</button>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <br>
-            <div class="about-content">
+        <section class="about section" id="about">
+            <div class="container split">
+                <div>
+                    <p class="eyebrow">ABOUT</p>
+                    <h2>A little<br>about me<span>.</span></h2>
+                </div>
                 <div class="about-text">
-                    <p>Having finished high school, I'm eager for what's next, bringing strong analytical and problem-solving skills developed through my studies.</p>
-                    <br>
-                    <p>I'm passionate about learning new tech and applying it creatively, with interests spanning computer science, math, and creative writing.</p>
-                    <br>
-                    <p>I'm committed to ongoing learning and growth, aiming for further education and experience in my areas of interest.</p>
-                </div>
-    
-
-            </div>
-        </div>
-    </section>
-
-  
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <br>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">📧</div>
-                        <div>
-                            <h4>Email</h4>
-                            <p>kaflekshitiz8@gmail.com</p>
-                        </div>
+                    <p>I'm originally from Nepal and currently studying Computer Engineering at the University of Texas at Arlington.</p>
+                    <p>I enjoy understanding how things work, exploring new ideas, and learning through hands-on experience.</p>
+                    <div class="education">
+                        <span class="mono">EDUCATION</span>
+                        <strong>The University of Texas at Arlington</strong>
+                        <span class="muted">B.S. in Computer Engineering</span>
                     </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">📱</div>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>+977 9748439785</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">📍</div>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Nawalparasi (East), Nepal</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <form>
-                        <input type="text" placeholder="Your Name" required>
-                        <input type="email" placeholder="Your Email" required>
-                        <input type="text" placeholder="Subject">
-                        <textarea placeholder="Your Message" required></textarea>
-                        <button type="submit" class="btn">Send Message</button>
-                    </form>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <ul class="social-links">
-                <li><a href="https://github.com/xitiez" target="_blank">GitHub</a></li>
-                <li><a href="https://www.linkedin.com/in/kshitiz-kafle-284179287/" target="_blank">LinkedIn</a></li>
-                <li><a href="https://www.facebook.com/xitiez" target="_blank">Facebook</a></li>
-                <li><a href="#" target="_blank">Instagram</a></li>
-            </ul>
-            <p class="footer-text">© 2025 Kshitiz Kafle. All rights reserved.</p>
-        </div>
+        <section class="section interests container" id="interests">
+            <p class="eyebrow">INTERESTS</p>
+            <h2>What draws me in<span>.</span></h2>
+            <p class="muted section-intro">Choose a topic to explore what I’m curious about.</p>
+            <div class="explorer" id="explorer" data-mode="hardware">
+                <div class="topic-buttons" aria-label="Explore interests">
+                    <button class="topic" data-topic="hardware" type="button" aria-pressed="true">
+                        <span class="topic-icon" aria-hidden="true">
+                            <svg viewBox="0 0 32 32"><rect x="8" y="8" width="16" height="16" rx="2"/><path d="M12 3v5m8-5v5m-8 16v5m8-5v5M3 12h5m-5 8h5m16-8h5m-5 8h5"/></svg>
+                        </span>
+                        <span>Computer architecture</span>
+                        <span class="topic-dot"></span>
+                    </button>
+                    <button class="topic" data-topic="silicon" type="button" aria-pressed="false">
+                        <span class="topic-icon" aria-hidden="true">
+                            <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M4 16h24M16 4v24M7.5 7.5l17 17m0-17-17 17"/></svg>
+                        </span>
+                        <span>Semiconductor technology</span>
+                        <span class="topic-dot"></span>
+                    </button>
+                    <button class="topic" data-topic="photonics" type="button" aria-pressed="false">
+                        <span class="topic-icon" aria-hidden="true">
+                            <svg viewBox="0 0 32 32"><path d="M3 16h8m10 0h8M16 3v8m0 10v8M6 6l6 6m8 8 6 6m0-20-6 6m-8 8-6 6"/><circle cx="16" cy="16" r="4"/></svg>
+                        </span>
+                        <span>Photonics</span>
+                        <span class="topic-dot"></span>
+                    </button>
+                </div>
+                <div class="topic-display">
+                    <svg class="topic-art" viewBox="0 0 500 320" aria-hidden="true">
+                        <defs>
+                            <pattern id="finegrid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="currentColor" opacity=".15"/></pattern>
+                        </defs>
+                        <rect width="500" height="320" fill="url(#finegrid)"/>
+                        <g class="diagram diagram-hardware">
+                            <rect x="190" y="100" width="120" height="120" rx="10"/>
+                            <rect x="211" y="121" width="78" height="78" rx="4"/>
+                            <path d="M190 126H134L90 82H10M190 160H25M190 194H134L90 238H10M310 126H366L410 82H490M310 160H475M310 194H366L410 238H490M230 100V35M270 220V285"/>
+                            <circle cx="250" cy="160" r="19"/>
+                        </g>
+                        <g class="diagram diagram-silicon">
+                            <ellipse cx="250" cy="160" rx="102" ry="102"/>
+                            <ellipse cx="250" cy="160" rx="79" ry="79"/>
+                            <path d="M149 160h202M250 59v202M178 88l144 144m0-144L178 232M191 111h118v98H191z"/>
+                            <path d="M60 160h89m202 0h89M250 22v37m0 202v37"/>
+                        </g>
+                        <g class="diagram diagram-photonics">
+                            <path d="M30 160H149c62 0 46-71 101-71s39 71 101 71h119"/>
+                            <path d="M30 160H149c62 0 46 71 101 71s39-71 101-71h119"/>
+                            <circle cx="250" cy="160" r="42"/>
+                            <circle cx="250" cy="160" r="57"/>
+                            <path d="M250 26v55m0 158v55M82 144v32m336-32v32"/>
+                        </g>
+                    </svg>
+                    <div class="display-copy" aria-live="polite">
+                        <span class="mono">SELECTED INTEREST</span>
+                        <h3 id="topic-title">Computer architecture</h3>
+                        <p id="topic-text">How digital logic and processor design turn instructions into meaningful computation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="container split">
+                <div>
+                    <p class="eyebrow">CONTACT</p>
+                    <h2>Let's connect<span>.</span></h2>
+                    <p class="muted section-intro">Always happy to meet curious people and explore new ideas.</p>
+                </div>
+                <div class="contact-links">
+                    <a href="mailto:kaflekshitiz8@gmail.com"><span>Email</span><span>Say hello</span></a>
+                    <a href="https://github.com/kaflekshitiz"><span>GitHub</span><span>kaflekshitiz</span></a>
+                    <a href="https://www.linkedin.com/in/kshitiz-kafle-284179287/"><span>LinkedIn</span><span>Kshitiz Kafle</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="container footer">
+        <span>&copy; 2026 Kshitiz Kafle</span>
+        <a href="#home">Back to top</a>
     </footer>
+</body>
 </html>
