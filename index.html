@@ -6,6 +6,7 @@
     <meta name="theme-color" content="#0b1018">
     <meta name="description" content="Kshitiz Kafle, Computer Engineering student at the University of Texas at Arlington.">
     <title>Kshitiz Kafle | Computer Engineering</title>
+    <link rel="preload" href="space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="kshitizstyle.css">
     <script src="portfolio.js" defer></script>
 </head>
@@ -36,7 +37,7 @@
                 </div>
                 <div class="profile-board" id="board">
                     <div class="board-top">
-                        <span class="mono">PERSONAL / INTERFACE</span>
+                        <span class="mono">SIGNAL / INTERFACE</span>
                         <span class="mono board-status"><span class="indicator"></span><span id="signal-status" aria-live="polite">STANDBY</span></span>
                     </div>
                     <div class="board-inner">
@@ -76,16 +77,33 @@
                                 <path pathLength="100" d="M280 378 L250 408 V460"/>
                             </g>
                         </svg>
-                        <span class="coordinate coordinate-top mono">TX / US</span>
-                        <span class="coordinate coordinate-bottom mono">UTA / CE</span>
-                        <div class="portrait">
-                            <img src="portrait.jpg" alt="Portrait of Kshitiz Kafle" fetchpriority="high">
-                            <div class="portrait-border"></div>
+                        <span class="coordinate coordinate-top mono">INPUT</span>
+                        <span class="coordinate coordinate-bottom mono">OUTPUT</span>
+                        <div class="chip" aria-hidden="true">
+                            <div class="chip-pins chip-pins-top"></div>
+                            <div class="chip-pins chip-pins-bottom"></div>
+                            <div class="chip-pins chip-pins-left"></div>
+                            <div class="chip-pins chip-pins-right"></div>
+                            <div class="chip-die">
+                                <svg class="chip-mark" viewBox="0 0 128 128" aria-hidden="true">
+                                    <g class="core-etch">
+                                        <path d="M64 3v17M64 108v17M3 64h17M108 64h17"/>
+                                        <rect x="20" y="20" width="88" height="88" rx="10"/>
+                                        <path d="M30 45V30h15m38 0h15v15m0 38v15H83m-38 0H30V83"/>
+                                    </g>
+                                    <g class="core-symbol">
+                                        <path d="M46 40v48M46 64l33-24M46 64l33 24"/>
+                                        <circle cx="46" cy="40" r="3"/><circle cx="46" cy="88" r="3"/>
+                                        <circle cx="79" cy="40" r="3"/><circle cx="79" cy="88" r="3"/>
+                                    </g>
+                                </svg>
+                                <span class="chip-label mono">SIGNAL CORE</span>
+                            </div>
                         </div>
                     </div>
                     <div class="board-bottom">
-                        <span class="mono board-hint">INTERACTIVE CIRCUIT</span>
-                        <button id="signal" class="signal-button" type="button"><span class="signal-icon" aria-hidden="true">&#9889;</span> Send a signal</button>
+                        <span class="mono board-hint">PULSES <span id="pulse-count">00</span></span>
+                        <button id="signal" class="signal-button" type="button"><span class="signal-icon" aria-hidden="true">+</span> Send a signal</button>
                     </div>
                 </div>
             </div>

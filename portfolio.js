@@ -1,13 +1,17 @@
 const board = document.getElementById("board");
 const signal = document.getElementById("signal");
 const status = document.getElementById("signal-status");
+const pulseCount = document.getElementById("pulse-count");
 const explorer = document.getElementById("explorer");
 const title = document.getElementById("topic-title");
 const description = document.getElementById("topic-text");
 
 let timer;
+let count = 0;
 signal.addEventListener("click", function () {
     clearTimeout(timer);
+    count += 1;
+    pulseCount.textContent = String(count).padStart(2, "0");
     board.classList.remove("pulse");
     void board.offsetWidth;
     board.classList.add("pulse");
